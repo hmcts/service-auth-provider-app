@@ -304,6 +304,8 @@ java:
         alias: microserviceKeys.deed_poll_api
       - name: microservicekey-powerplatform-woc
         alias: microserviceKeys.powerplatform_woc
+      - name: microservicekey-pvp-api
+        alias: microserviceKeys.pvp_api
 
   image: 'hmctsprod.azurecr.io/rpe/service-auth-provider:latest'
   ingressHost: rpe-service-auth-provider-{{ .Values.global.environment }}.service.core-compute-{{ .Values.global.environment }}.internal
