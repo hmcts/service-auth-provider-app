@@ -304,6 +304,8 @@ java:
         alias: microserviceKeys.deed_poll_api
       - name: microservicekey-powerplatform-woc
         alias: microserviceKeys.powerplatform_woc
+      - name: microservicekey-pvp-api
+        alias: microserviceKeys.pvp_api
       - name: microservicekey-tec-backend
         alias: microserviceKeys.tec_backend
 
