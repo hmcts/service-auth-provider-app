@@ -308,6 +308,10 @@ java:
         alias: microserviceKeys.pvp_api
       - name: microservicekey-tec-backend
         alias: microserviceKeys.tec_backend
+      - name: microservicekey-divsearch-case-api
+        alias: microserviceKeys.divsearch_case_api
+      - name: microservicekey-divsearch-frontend
+        alias: microserviceKeys.divsearch_frontend
 
   image: 'hmctsprod.azurecr.io/rpe/service-auth-provider:latest'
   ingressHost: rpe-service-auth-provider-{{ .Values.global.environment }}.service.core-compute-{{ .Values.global.environment }}.internal
